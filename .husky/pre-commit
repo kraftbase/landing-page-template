@@ -1,1 +1,5 @@
+# Lint and format check on staged files only
 pnpm biome check --staged
+
+# Ensure the project builds without errors before committing
+pnpm build
